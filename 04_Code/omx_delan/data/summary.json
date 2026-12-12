@@ -1,0 +1,199 @@
+{
+  "train": {
+    "n_traj": 50,
+    "T": 8.0,
+    "seed": 1,
+    "speed": 1.0,
+    "rejected_reference": 85,
+    "rejected_contact": 4,
+    "valid_fraction": 1.0,
+    "samples": 40000,
+    "valid_samples": 40000,
+    "q_min": [
+      -2.141,
+      -1.053,
+      -1.113,
+      -1.103
+    ],
+    "q_max": [
+      2.0,
+      0.944,
+      1.032,
+      1.499
+    ],
+    "qd_abs_max": [
+      2.812,
+      2.6,
+      2.127,
+      2.563
+    ],
+    "qd_abs_p99": [
+      2.393,
+      1.543,
+      1.539,
+      2.144
+    ],
+    "qdd_abs_p99": [
+      9.6,
+      8.21,
+      8.75,
+      9.39
+    ],
+    "tau_abs_max": [
+      2.145,
+      2.531,
+      2.523,
+      2.373
+    ],
+    "tau_saturated_fraction": 0.0,
+    "tracking_rmse_rad": 0.014981646751358298
+  },
+  "val": {
+    "n_traj": 8,
+    "T": 8.0,
+    "seed": 2,
+    "speed": 1.0,
+    "rejected_reference": 13,
+    "rejected_contact": 1,
+    "valid_fraction": 1.0,
+    "samples": 6400,
+    "valid_samples": 6400,
+    "q_min": [
+      -1.679,
+      -1.059,
+      -1.005,
+      -1.257
+    ],
+    "q_max": [
+      1.34,
+      0.646,
+      0.804,
+      1.188
+    ],
+    "qd_abs_max": [
+      2.577,
+      1.737,
+      1.666,
+      2.566
+    ],
+    "qd_abs_p99": [
+      2.335,
+      1.546,
+      1.387,
+      2.007
+    ],
+    "qdd_abs_p99": [
+      9.65,
+      8.24,
+      9.57,
+      9.62
+    ],
+    "tau_abs_max": [
+      2.178,
+      2.288,
+      2.062,
+      2.099
+    ],
+    "tau_saturated_fraction": 0.0,
+    "tracking_rmse_rad": 0.014872631484076507
+  },
+  "test": {
+    "n_traj": 15,
+    "T": 8.0,
+    "seed": 3,
+    "speed": 1.0,
+    "rejected_reference": 30,
+    "rejected_contact": 1,
+    "valid_fraction": 1.0,
+    "samples": 12000,
+    "valid_samples": 12000,
+    "q_min": [
+      -1.83,
+      -1.177,
+      -1.002,
+      -1.281
+    ],
+    "q_max": [
+      1.92,
+      0.825,
+      0.979,
+      1.452
+    ],
+    "qd_abs_max": [
+      2.603,
+      2.681,
+      1.729,
+      2.489
+    ],
+    "qd_abs_p99": [
+      2.476,
+      2.451,
+      1.341,
+      1.846
+    ],
+    "qdd_abs_p99": [
+      9.63,
+      8.2,
+      8.16,
+      9.22
+    ],
+    "tau_abs_max": [
+      2.325,
+      2.433,
+      2.055,
+      1.763
+    ],
+    "tau_saturated_fraction": 0.0,
+    "tracking_rmse_rad": 0.015803209850133906
+  },
+  "test_fast": {
+    "n_traj": 15,
+    "T": 8.0,
+    "seed": 4,
+    "speed": 2.0,
+    "rejected_reference": 27,
+    "rejected_contact": 3,
+    "valid_fraction": 1.0,
+    "samples": 12000,
+    "valid_samples": 12000,
+    "q_min": [
+      -2.088,
+      -1.074,
+      -1.086,
+      -1.155
+    ],
+    "q_max": [
+      2.436,
+      0.727,
+      0.82,
+      1.297
+    ],
+    "qd_abs_max": [
+      5.314,
+      3.075,
+      3.091,
+      4.694
+    ],
+    "qd_abs_p99": [
+      4.69,
+      2.486,
+      2.621,
+      3.275
+    ],
+    "qdd_abs_p99": [
+      24.06,
+      14.53,
+      13.01,
+      16.73
+    ],
+    "tau_abs_max": [
+      3.703,
+      3.14,
+      2.734,
+      2.798
+    ],
+    "tau_saturated_fraction": 0.0,
+    "tracking_rmse_rad": 0.024462852974263247,
+    "fraction_outside_training_speed": 0.29525
+  }
+}
